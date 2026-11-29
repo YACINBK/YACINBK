@@ -6,21 +6,27 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-yacinbenkacem.me-050705?style=for-the-badge&logo=firefoxbrowser&logoColor=8FFF52&labelColor=11160F)](https://yacinbenkacem.me/)
 [![GitHub](https://img.shields.io/badge/GitHub-YACINBK-050705?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=11160F)](https://github.com/YACINBK)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yacin%20Ben%20Kacem-050705?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=11160F)](https://www.linkedin.com/in/yacin-ben-kacem/)
-[![Email](https://img.shields.io/badge/Email-Open%20to%20Work-050705?style=for-the-badge&logo=gmail&logoColor=8FFF52&labelColor=11160F)](mailto:yacinbenkacem19@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yassine%20Ben%20Kacem-050705?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=11160F)](https://www.linkedin.com/in/yassine-ben-kacem/)
+[![Email](https://img.shields.io/badge/Email-PFE%20from%20Feb%202027-050705?style=for-the-badge&logo=gmail&logoColor=8FFF52&labelColor=11160F)](mailto:yacinbenkacem19@gmail.com)
 
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="assets/hero-runtime-panel.svg" width="860" alt="Final-year Software Engineering student at ENISO, building secure AI agents and grounded RAG systems"/>
+  <img src="assets/hero-runtime-panel.svg" width="860" alt="AI engineer and final-year Software Engineering student at ENISO: secure, fast and proven AI systems"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="assets/expertise-panel.svg" width="860" alt="Agentic AI and RAG, AI security and evaluation, resilient automation"/>
+  <img src="assets/expertise-panel.svg" width="860" alt="Agentic AI and RAG, AI security and evaluation, streaming and systems design, resilient automation"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="assets/results-panel.svg" width="860" alt="Measured results: 0 of 280 access violations, 46% less context, 110 API calls matched to the original, 268 MiB streamed in 9 MB"/>
 </div>
 
 <br/>
@@ -31,13 +37,17 @@
 
 <!-- Each complete card is its own link; SVG-internal links do not work in README images. -->
 <p align="center">
+  <a href="https://github.com/YACINBK/Vertx_ECDTFWK"><img src="assets/project-tutor.svg" width="280" alt="AI Tutor Platform — View repository"/></a>
   <a href="https://github.com/YACINBK/Agentic_Rag_Assistant"><img src="assets/project-rag.svg" width="280" alt="Secure Role-Aware RAG Assistant — View repository"/></a>
   <a href="https://github.com/YACINBK/ux-insight-platform"><img src="assets/project-ux-insight.svg" width="280" alt="UX Insight Platform — View repository"/></a>
-  <a href="https://github.com/YACINBK/content-automation"><img src="assets/project-video.svg" width="280" alt="Agentic Video Production Pipeline — View repository"/></a>
 </p>
 
 <details>
 <summary><strong>Inside the projects — what I built and why it matters</strong></summary>
+
+**[AI Tutor Platform: four-service re-architecture](https://github.com/YACINBK/Vertx_ECDTFWK) · 2026**
+
+An AI tutoring app that streams step-by-step lessons live, rebuilt from the open-source LearnHarness tutor as four separately developed Java services: agent backend, public streaming layer, gateway, and learner-profile store. I owned the streaming layer (Vert.x), the web and desktop front-end connection (Next.js, Electron), and the integration of all four across four machines over Tailscale. A **268 MiB stream is held in about 9 MB of memory** with 2.6 ms added per frame, and stalled streams never slow other users. Fidelity is proven, not assumed: **110 API calls compared against the original app**, 90 automated tests, and tests verified to fail when retry, circuit-breaker or shutdown logic is removed. A written review of my first version found and fixed **18 defects (4 critical)**, each pinned by a test.
 
 **[Secure Role-Aware RAG Assistant](https://github.com/YACINBK/Agentic_Rag_Assistant) · White Cape Technologies, 2026**
 
@@ -51,7 +61,7 @@ Turns screenshots and interaction data into evidence-backed UX reports. Combines
 
 Runs video production end to end with Python, Playwright, FFmpeg, Whisper, and voice-cloning TTS. Inspects completed work before each step, reformulates rejected generations, and resumes after interruption. Selector fallbacks and retries make browser steps more resilient.
 
-**Also building:** MCP tools and planner–generator–evaluator workflows for daily development, plus [AI image vectorization](https://github.com/YACINBK/image-vectorization) and [QuickFlow](https://github.com/TaherBenAfia/quickflow).
+**Also built:** [QuickFlow](https://github.com/TaherBenAfia/quickflow) (Spring AI, Keycloak OIDC with Google/Microsoft federation and MFA), [AI image vectorization](https://github.com/YACINBK/image-vectorization). **Also building:** MCP tools and planner–generator–evaluator workflows for daily development.
 
 </details>
 
@@ -72,7 +82,7 @@ Runs video production end to end with Python, Playwright, FFmpeg, Whisper, and v
 </div>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=fastapi,spring,angular,react,pytorch,tensorflow&theme=dark&perline=6" alt="Frameworks and AI"/>
+  <img src="https://skillicons.dev/icons?i=fastapi,spring,angular,react,nextjs,electron,pytorch,tensorflow&theme=dark&perline=8" alt="Frameworks and AI"/>
 </div>
 
 <div align="center">
@@ -103,5 +113,5 @@ Runs video production end to end with Python, Playwright, FFmpeg, Whisper, and v
 <br/>
 
 <div align="center">
-  <a href="mailto:yacinbenkacem19@gmail.com"><img src="assets/closing-cta.svg" width="860" alt="Open to internships and collaborations in secure agentic AI, RAG, and automation"/></a>
+  <a href="mailto:yacinbenkacem19@gmail.com"><img src="assets/closing-cta.svg" width="860" alt="Open to a 6-month final-year internship from February 2027 in AI engineering, secure backends and systems design"/></a>
 </div>

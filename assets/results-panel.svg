@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="110" viewBox="0 0 860 110" role="img" aria-label="Measured results: 0 of 280 access violations, 46 percent less context, 110 API calls matched to the original, 268 MiB streamed in 9 MB">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b0f0c"/>
+      <stop offset="50%" stop-color="#111a12"/>
+      <stop offset="100%" stop-color="#0b0f0c"/>
+    </linearGradient>
+  </defs>
+  <rect width="860" height="110" rx="16" fill="#050705"/>
+  <rect width="860" height="110" rx="16" fill="url(#bg)" opacity="0.45"/>
+  <rect x="12" y="12" width="836" height="86" rx="12" fill="none" stroke="#1f2b22"/>
+  <text x="28" y="30" fill="#8FFF52" font-size="10" font-family="Segoe UI, Inter, Arial, sans-serif" letter-spacing="2">// MEASURED RESULTS</text>
+  <g font-family="Segoe UI, Inter, Arial, sans-serif">
+    <text x="28" y="62" fill="#8FFF52" font-size="22" font-weight="700">0 / 280</text>
+    <text x="28" y="78" fill="#E5F5E5" font-size="9.5" letter-spacing="1">ACCESS VIOLATIONS</text>
+    <text x="28" y="91" fill="#8CA08A" font-size="10">audited retrievals</text>
+  </g>
+  <g font-family="Segoe UI, Inter, Arial, sans-serif">
+    <text x="234" y="62" fill="#C5FF00" font-size="22" font-weight="700">46% less</text>
+    <text x="234" y="78" fill="#E5F5E5" font-size="9.5" letter-spacing="1">CONTEXT TO THE MODEL</text>
+    <text x="234" y="91" fill="#8CA08A" font-size="10">same evidence</text>
+  </g>
+  <line x1="220" y1="46" x2="220" y2="88" stroke="#1f2b22"/>
+  <g font-family="Segoe UI, Inter, Arial, sans-serif">
+    <text x="440" y="62" fill="#8FFF52" font-size="22" font-weight="700">110 calls</text>
+    <text x="440" y="78" fill="#E5F5E5" font-size="9.5" letter-spacing="1">MATCHED TO THE ORIGINAL</text>
+    <text x="440" y="91" fill="#8CA08A" font-size="10">AI tutor rebuild</text>
+  </g>
+  <line x1="426" y1="46" x2="426" y2="88" stroke="#1f2b22"/>
+  <g font-family="Segoe UI, Inter, Arial, sans-serif">
+    <text x="646" y="62" fill="#C5FF00" font-size="22" font-weight="700">268 MiB in 9 MB</text>
+    <text x="646" y="78" fill="#E5F5E5" font-size="9.5" letter-spacing="1">STREAMED UNDER LOAD</text>
+    <text x="646" y="91" fill="#8CA08A" font-size="10">backpressure, 2.6 ms/frame</text>
+  </g>
+  <line x1="632" y1="46" x2="632" y2="88" stroke="#1f2b22"/>
+</svg>
