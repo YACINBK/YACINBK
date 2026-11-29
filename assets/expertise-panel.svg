@@ -38,7 +38,7 @@
   <g font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" fill="#8CA08A">
     <text x="28" y="100">LangGraph · tool calling · reranking</text>
     <text x="238" y="100">RBAC · OIDC · measured retrieval</text>
-    <text x="448" y="100">Vert.x · backpressure · ArchUnit</text>
+    <text x="448" y="100">backpressure · parity proofs · architecture tests</text>
     <text x="658" y="100">MCP · retries · resumable pipelines</text>
   </g>
   <line x1="28" y1="114" x2="832" y2="114" stroke="#1f2b22"/>
